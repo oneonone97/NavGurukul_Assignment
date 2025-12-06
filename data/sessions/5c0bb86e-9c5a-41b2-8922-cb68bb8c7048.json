@@ -1,0 +1,12 @@
+{
+  "session_id": "5c0bb86e-9c5a-41b2-8922-cb68bb8c7048",
+  "student_name": "Alice Johnson",
+  "project_title": "Machine Learning Image Classifier",
+  "status": "active",
+  "created_at": "2025-12-06T15:04:09.416438",
+  "interviewer": {
+    "name": "AI Interviewer System",
+    "version": "1.0.0"
+  },
+  "updated_at": "2025-12-06T15:04:09.416438"
+}
